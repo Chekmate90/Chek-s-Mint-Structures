@@ -13,8 +13,8 @@
             "probability": 0.15
           },
           "output_state": {
-            "Name": "minecraft:grass_block",
-            "Properties": {
+            "id": "minecraft:grass_block",
+            "properties": {
               "snowy": "false"
             }
           }

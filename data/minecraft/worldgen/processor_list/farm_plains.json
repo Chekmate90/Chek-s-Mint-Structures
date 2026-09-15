@@ -13,8 +13,8 @@
             "predicate_type": "minecraft:always_true"
           },
           "output_state": {
-            "Name": "minecraft:carrots",
-            "Properties": {
+            "id": "minecraft:carrots",
+            "properties": {
               "age": "0"
             }
           }
@@ -29,7 +29,7 @@
             "predicate_type": "minecraft:always_true"
           },
           "output_state": {
-            "Name": "minecraft:air"
+            "id": "minecraft:air"
           }
         },
         {
@@ -42,8 +42,8 @@
             "predicate_type": "minecraft:always_true"
           },
           "output_state": {
-            "Name": "minecraft:potatoes",
-            "Properties": {
+            "id": "minecraft:potatoes",
+            "properties": {
               "age": "0"
             }
           }
@@ -58,8 +58,8 @@
             "predicate_type": "minecraft:always_true"
           },
           "output_state": {
-            "Name": "minecraft:beetroots",
-            "Properties": {
+            "id": "minecraft:beetroots",
+            "properties": {
               "age": "0"
             }
           }

@@ -13,8 +13,8 @@
             "probability": 0.4
           },
           "output_state": {
-            "Name": "minecraft:flowering_azalea_leaves",
-            "Properties": {
+            "id": "minecraft:flowering_azalea_leaves",
+            "properties": {
               "persistent": "true"
             }
           }
@@ -29,7 +29,7 @@
             "probability": 0.85
           },
           "output_state": {
-            "Name": "minecraft:packed_mud"
+            "id": "minecraft:packed_mud"
           }
         },
         {
@@ -42,7 +42,7 @@
             "probability": 1
           },
           "output_state": {
-            "Name": "minecraft:coarse_dirt"
+            "id": "minecraft:coarse_dirt"
           }
         }
       ]

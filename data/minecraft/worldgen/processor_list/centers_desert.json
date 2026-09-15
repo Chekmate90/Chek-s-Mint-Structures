@@ -13,7 +13,7 @@
             "probability": 0.5
           },
           "output_state": {
-            "Name": "minecraft:smooth_sandstone"
+            "id": "minecraft:smooth_sandstone"
           }
         },
         {
@@ -26,7 +26,7 @@
             "probability": 0.2
           },
           "output_state": {
-            "Name": "minecraft:red_sand"
+            "id": "minecraft:red_sand"
           }
         }
       ]
