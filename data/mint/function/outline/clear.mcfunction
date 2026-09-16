@@ -1,4 +1,4 @@
-schedule clear mint:outline/tick
+schedule clear mint:internal/outline/tick
 data modify storage mint:outline busy set value 0b
 data modify storage mint:outline phase set value "cancelled"
 execute in minecraft:overworld run kill @e[type=minecraft:block_display,tag=mint_outline_preview]
